@@ -1,0 +1,3 @@
+Player	6
+Player	1
+Player	0
